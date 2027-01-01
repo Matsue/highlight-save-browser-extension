@@ -4,7 +4,7 @@
   "main": "index.cjs",
   "dependencies": {
     "domhandler": "^6.0.0",
-    "domutils-core": "npm:domutils@4.1.0"
+    "domutils-core": "npm:domutils@4.1.2"
   },
   "version": "1.0.0"
 }
