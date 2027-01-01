@@ -14,7 +14,12 @@
     "release": "node scripts/release.js"
   },
   "devDependencies": {
+    "domutils": "file:tools/domutils-compat",
     "vitest": "^5.0.2",
     "web-ext": "^10.7.0"
+  },
+  "overrides": {
+    "domutils": "$domutils",
+    "css-what": "8.1.0"
   }
 }
